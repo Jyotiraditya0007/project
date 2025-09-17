@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PeakForm — Fitness & Coaching</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">PF</div>
+        <div>
+          <div style="font-weight:700;">PeakForm</div>
+          <div style="font-size:12px;color:var(--muted);margin-top:2px">Train smarter. Live stronger.</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#programs">Programs</a>
+        <a href="#trainers">Trainers</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+        <a class="cta" href="#pricing">Get Started</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <span class="eyebrow">New — 30 day challenge</span>
+          <h1>Transform your body — progress you can track.</h1>
+          <p class="lead">Personalised plans, video coaching, nutrition guides and an accountability system that actually works. Start from home or the gym.</p>
+          <div class="actions">
+            <button class="btn primary" onclick="document.getElementById('pricing').scrollIntoView({behavior:'smooth'})">Start free trial</button>
+            <button class="btn" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Contact coach</button>
+          </div>
+
+          <div style="margin-top:20px;display:flex;gap:8px;align-items:center">
+            <div class="pill">Beginners welcome</div>
+            <div class="pill">Live classes</div>
+            <div class="pill">Nutrition</div>
+          </div>
+        </div>
+
+        <aside class="card-preview">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px">
+            <div>
+              <div style="font-size:13px;color:var(--muted)">Weekly progress</div>
+              <div style="font-weight:800;font-size:18px">+3.8% strength</div>
+            </div>
+            <div style="text-align:right">
+              <div style="font-size:13px;color:var(--muted)">Streak</div>
+              <div style="font-weight:800">12 days</div>
+            </div>
+          </div>
+
+          <div class="stats">
+            <div class="stat">
+              <h3>4.3k</h3>
+              <p>Active members</p>
+            </div>
+            <div class="stat">
+              <h3>+25%</h3>
+              <p>Avg. strength gain</p>
+            </div>
+            <div class="stat">
+              <h3>98%</h3>
+              <p>Coach satisfaction</p>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section id="programs">
+        <h2 style="font-family: 'Montserrat';">Programs</h2>
+        <p class="muted">Choose a program that fits your goals — muscle, fat-loss, mobility or sport-specific.</p>
+        <div class="grid" style="margin-top:16px">
+          <div class="feature">
+            <h4>Strength Builder</h4>
+            <p>4-week program focused on compound lifts, progressive overload and solid technique coaching.</p>
+          </div>
+          <div class="feature">
+            <h4>Fat Loss & Conditioning</h4>
+            <p>High intensity circuits, metabolic conditioning and nutrition targets for sustainable fat loss.</p>
+          </div>
+          <div class="feature">
+            <h4>Mobility & Recovery</h4>
+            <p>Daily mobility flows, joint health routines and active recovery plans to keep you training longer.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="trainers">
+        <h2 style="font-family: 'Montserrat';">Meet our trainers</h2>
+        <p class="muted">Experienced coaches with varied backgrounds — strength, bodybuilding, sports rehab and nutrition.</p>
+        <div class="trainers" style="margin-top:16px">
+          <div class="trainer">
+            <div class="avatar">AS</div>
+            <div>
+              <h5>Aarav Singh</h5>
+              <p>Strength coach • 8 yrs exp • Specialises in powerlifting and hypertrophy.</p>
+            </div>
+          </div>
+
+          <div class="trainer">
+            <div class="avatar">RM</div>
+            <div>
+              <h5>Rhea Mehra</h5>
+              <p>Conditioning coach • 6 yrs • Focus on HIIT and metabolic programming.</p>
+            </div>
+          </div>
+
+          <div class="trainer">
+            <div class="avatar">VK</div>
+            <div>
+              <h5>Vikram Kapoor</h5>
+              <p>Physio & mobility • 10 yrs • Rehab and corrective exercise specialist.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="pricing">
+        <h2 style="font-family: 'Montserrat';">Pricing</h2>
+        <p class="muted">Simple plans. Cancel anytime. All plans include access to our app, video library and community.</p>
+        <div class="pricing" style="margin-top:14px">
+          <div class="plan">
+            <h3>Basic</h3>
+            <div class="price">₹499 / mo</div>
+            <ul>
+              <li>Community access</li>
+              <li>Weekly workouts</li>
+              <li>Limited support</li>
+            </ul>
+            <button class="btn primary" style="margin-top:12px">Choose Basic</button>
+          </div>
+
+          <div class="plan" style="border:2px solid rgba(255,255,255,0.06);">
+            <h3>Pro</h3>
+            <div class="price">₹999 / mo</div>
+            <ul>
+              <li>Personalised plan</li>
+              <li>Nutrition guide</li>
+              <li>Weekly check-ins</li>
+            </ul>
+            <button class="btn primary" style="margin-top:12px">Choose Pro</button>
+          </div>
+
+          <div class="plan">
+            <h3>Coach</h3>
+            <div class="price">₹3,499 / mo</div>
+            <ul>
+              <li>1:1 coaching</li>
+              <li>Daily support</li>
+              <li>Video form checks</li>
+            </ul>
+            <button class="btn primary" style="margin-top:12px">Get Coach</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h2 style="font-family: 'Montserrat';">Get in touch</h2>
+        <p class="muted">Questions about plans, or want a sample program? Send a message.</p>
+        <div class="contact" style="margin-top:14px">
+          <div>
+            <form id="contactForm" onsubmit="return handleSubmit(event)">
+              <label for="name">Full name</label>
+              <input id="name" name="name" required placeholder="Your name">
+
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" required placeholder="you@email.com">
+
+              <label for="goal">Primary goal</label>
+              <select id="goal" name="goal">
+                <option>Build muscle</option>
+                <option>Lose fat</option>
+                <option>Improve fitness</option>
+                <option>Increase mobility</option>
+              </select>
+
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Tell us a bit about your current routine"></textarea>
+
+              <button class="btn primary submit" type="submit">Send message</button>
+            </form>
+          </div>
+
+          <aside style="background:var(--card);padding:18px;border-radius:12px;">
+            <h3>Studio info</h3>
+            <p class="muted">Open Mon — Sat • 6:00 — 21:00</p>
+            <p class="muted" style="margin-top:8px">Address: 22 Fitness Lane, Wellness City</p>
+            <div style="margin-top:12px">
+              <div class="pill">Free trial session</div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <div class="container" style="max-width:var(--maxwidth);">
+        <div style="padding-top:8px;padding-bottom:8px">© <span id="year"></span> PeakForm · Built with jyotiraditya-singh❤️</div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    function handleSubmit(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      if(!name){alert('Please enter your name');return false}
+      alert('Thanks, ' + name + '! We\'ll get back to you soon. (This is a demo.)');
+      e.target.reset();
+      return false;
+    }
+  </script>
+</body>
+</html>
